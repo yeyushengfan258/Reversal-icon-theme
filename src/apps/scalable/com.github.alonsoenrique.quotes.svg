@@ -21,6 +21,10 @@
  <rect x="1.1906" y="1.1906" width="14.552" height="14.552" ry="3.9687" fill="url(#linearGradient1053)" stroke-linecap="round" stroke-width=".72611"/>
  <g transform="translate(-22.438 -.00021125)">
   <path d="m30.904 3.8365c-2.5146-1.8e-5 -4.5531 1.989-4.5532 4.4426 1.66e-4 1.1596 0.46539 2.2729 1.2955 3.1027 0.0024 0.45721-0.01335 1.1576-0.49506 1.6986 1.2821 0.10472 1.9866-0.31362 2.4613-0.54364 0.41913 0.12187 0.85402 0.18416 1.2914 0.185 2.5145-9.1e-5 4.5533-1.989 4.5532-4.4426-5.1e-5 -2.4535-2.0388-4.4425-4.5532-4.4426z" fill="#fff" style="paint-order:fill markers stroke"/>
-  <text x="28.66024" y="8.5073442" fill="#2fbaff" font-family="TSCu_Times" font-size="13.627px" stroke-width=".34068" style="font-variant-caps:normal;font-variant-east-asian:normal;font-variant-ligatures:normal;font-variant-numeric:normal;line-height:1.25" xml:space="preserve"><tspan x="28.66024" y="8.5073442" fill="#2fbaff" font-family="TSCu_Times" font-size="13.627px" stroke-width=".34068" style="font-variant-caps:normal;font-variant-east-asian:normal;font-variant-ligatures:normal;font-variant-numeric:normal">,,</tspan></text>
+  <path
+       d="m 31.276624,7.0765093 q -0.177151,0.722231 -0.517826,1.5807319 -0.327048,0.872128 -0.654096,1.6079858 h -0.885755 q 0.190778,-0.7767388 0.381556,-1.7033748 0.204405,-0.9266359 0.299794,-1.6352399 h 1.280938 z m 3.652031,0 q -0.177151,0.722231 -0.517826,1.5807319 -0.327048,0.872128 -0.654096,1.6079858 h -0.885755 q 0.190778,-0.7767388 0.381556,-1.7033748 0.204405,-0.9266359 0.299794,-1.6352399 h 1.280938 z"
+      
+       style="font-size:13.627px;line-height:1.25;font-family:TSCu_Times;fill:#2fbaff;stroke-width:0.34068"
+       aria-label=",," />
  </g>
 </svg>

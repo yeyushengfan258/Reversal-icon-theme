@@ -16,114 +16,11 @@
  <path d="m4.4978 1.05a3.433 3.433 0 0 0-3.44 3.44v7.9368a3.433 3.433 0 0 0 3.44 3.44h3.4395a0.52916 0.52916 0 0 1 0.52916-0.52916 0.52916 0.52916 0 0 1 0.52916 0.52916h3.4405a3.433 3.433 0 0 0 3.44-3.44v-7.9368a3.433 3.433 0 0 0-3.44-3.44h-7.9384z" fill="url(#b)"/>
  <path d="m4.4978 1.0578v1.6335l1.0583 1.0588v-2.6923h-1.0583zm1.587 0v3.2204l0.92602 0.92654 0.17828-0.17776h-0.31005v-3.9692h-0.79425zm1.3234 0v3.7501l0.83973-0.83973h-0.045991v-2.9104h-0.79373zm1.3229 0v2.4272l0.79373-0.79373v-1.6335h-0.79373zm1.3229 0v1.852l-2.669 2.6701 0.28783 0.28732 3.1755-3.1755v-1.634h-0.79425zm1.3229 0v1.852l-3.5548 3.5553-0.14986-0.14934-0.14934 0.15038-0.5121-0.51314-0.51159 0.5121-0.15038-0.14934-0.14883 0.15038-3.5553-3.5563v-1.3131a3.421 3.421 0 0 0-1.017 0.9932v1.8882l-0.56998 0.56998v0.56998l0.85523 0.85368h2.5362l-1.9761-1.9761a0.397 0.397 0 0 1-0.35708-0.3948 0.397 0.397 0 0 1 0.39687-0.39687 0.397 0.397 0 0 1 0.39687 0.39687 0.397 0.397 0 0 1-0.0067178 0.075963l2.2949 2.2949h7.542l1.9952-2.2799h1.125a3.454 3.454 0 0 0-0.038239-0.2837h-1.0867v-1.14l-2.2804 2.5636h-0.85471l2.2799-2.5636v-1.4004a3.423 3.423 0 0 0-1.1803-0.29972v1.8417l-3.5548 3.5553-0.37516-0.37413 3.4002-3.3997v-1.6335h-0.79322zm-7.4077 0.040307a3.435 3.435 0 0 0-0.79425 0.22014v1.373l3.1749 3.1749 0.28732-0.28732-0.55241-0.55189h-0.52864v-0.53019l-1.5859-1.587v-1.8117h-0.0010335zm-0.060977 8.7921-2.8504 2.2799v0.25579c0 0.193 0.020125 0.38133 0.050125 0.56533l1.6603-1.1064v0.56998l-1.5441 1.0294c0.012 0.037 0.02679 0.073068 0.03979 0.11007h0.93377v1.388c0.47 0.424 1.0575 0.71791 1.7105 0.82991v-0.008268a3.433 3.433 0 0 1-0.4687-0.11885v-1.4784c0-0.30892 0.19495-0.57023 0.4687-0.66971v-0.79684l1.7089-1.4252h0.85471l-1.7099 1.4252v0.75343h0.57618a0.397 0.397 0 0 1-0.044958-0.16743 0.397 0.397 0 0 1 0.35708-0.3948l3.0401-3.0401h-4.781l-0.0010335-0.0010335zm5.4058 0 0.063044 0.063044-3.2979 3.2969a0.397 0.397 0 0 1 0.0067178 0.075963 0.397 0.397 0 0 1-0.044958 0.16743h0.80304l2.5321-2.5316 0.14883 0.14986 0.15038-0.14986 0.51107 0.5121 0.51159-0.5121 0.15038 0.14986 0.14986-0.14986 3.5537 3.5553v0.61907c0.223-0.174 0.42333-0.3754 0.59633-0.5984l-3.2023-3.2018 0.37413-0.37413 3.1258 3.1258c0.191-0.349 0.32502-0.73354 0.38602-1.1425l-1.9518-2.4851h-0.56998l-0.56998-0.56998h-3.4261zm1.5342 1.6707-0.28835 0.28732 1.6453 1.6453h0.57515l-1.9321-1.9327zm-1.3244 0.001033-1.9311 1.9316h0.57463l0.56275-0.56326v-0.52916h0.53019l0.55086-0.55189-0.28732-0.28732zm0.66248 0.6599-0.92602 0.92602v0.34571h0.79373v-1.0935h0.31005l-0.17776-0.17828zm0.39687 0.39738v0.87435h0.79373v-0.035656h0.044958l-0.83869-0.83869zm2.9104 1.5875v1.4893c0.18383-0.059002 0.36127-0.1315 0.52967-0.2191v-0.74103l-0.52967-0.52916zm-5.027 1.1312a0.52916 0.52916 0 0 1 0.23771 0.064077 0.52916 0.52916 0 0 0-0.23771-0.064077zm0 0a0.52916 0.52916 0 0 0-0.23719 0.063561 0.52916 0.52916 0 0 1 0.23719-0.063561zm-0.29765 0.10387a0.52916 0.52916 0 0 0-0.12764 0.12764 0.52916 0.52916 0 0 1 0.12764-0.12764zm-0.16795 0.1881a0.52916 0.52916 0 0 0-0.063561 0.23719 0.52916 0.52916 0 0 1 0.063561-0.23719zm-0.063561 0.23719h-0.26458v0.001034h0.26458a0.52916 0.52916 0 0 1 0-0.001034zm4.7624-0.013952a3.433 3.433 0 0 1-0.26354 0.013952h-0.53019v0.001034h0.53019c0.089 0 0.17554-0.004886 0.26354-0.011886v-0.0031z" fill="#000000" opacity=".1"/>
  <g font-family="'Bitstream Vera Sans'" font-size="3.001" stroke-width=".489">
-  <text transform="translate(0 -280.07)" x="229.104" y="286.294" opacity=".8" style="line-height:0%" xml:space="preserve"/>
-  <text transform="translate(0 -280.07)" x="234.78" y="276.641" opacity=".8" style="line-height:0%" xml:space="preserve"/>
-  <text transform="translate(0 -280.07)" x="-113.626" y="269.515" opacity=".8" style="line-height:0%" xml:space="preserve"/>
-  <text transform="translate(0 -280.07)" x="-545.696" y="446.152" opacity=".8" style="line-height:0%" xml:space="preserve"/>
-  <text transform="translate(0 -280.07)" x="-86.501" y="178.224" opacity=".8" style="line-height:0%" xml:space="preserve"/>
-  <text transform="translate(0 -280.07)" x="104.837" y="80.264" opacity=".8" style="line-height:0%" xml:space="preserve"/>
-  <text transform="translate(0 -280.07)" x="110.514" y="70.612" opacity=".8" style="line-height:0%" xml:space="preserve"/>
-  <text transform="translate(0 -280.07)" x="-242.845" y="68.903" opacity=".8" style="line-height:0%" xml:space="preserve"/>
-  <text transform="translate(0 -280.07)" x="103.188" y="4.168" opacity=".8" style="line-height:0%" xml:space="preserve"/>
-  <text transform="translate(0 -280.07)" x="455.283" y="152.645" opacity=".8" style="line-height:0%" xml:space="preserve"/>
-  <text transform="translate(0 -280.07)" x="460.96" y="142.992" opacity=".8" style="line-height:0%" xml:space="preserve"/>
-  <text transform="translate(0 -280.07)" x="107.6" y="141.284" opacity=".8" style="line-height:0%" xml:space="preserve"/>
-  <text transform="translate(0 -280.07)" x="453.634" y="76.549" opacity=".8" style="line-height:0%" xml:space="preserve"/>
-  <text transform="translate(0 -280.07)" x="-114.588" y="129.89" opacity=".8" style="line-height:0%" xml:space="preserve"/>
-  <text transform="translate(0 -280.07)" x="-546.659" y="306.528" opacity=".8" style="line-height:0%" xml:space="preserve"/>
-  <text transform="translate(0 -280.07)" x="-140.396" y="328.531" opacity=".8" style="line-height:0%" xml:space="preserve"/>
-  <text transform="translate(0 -280.07)" x="122.355" y="286.079" opacity=".8" style="line-height:0%" xml:space="preserve"/>
-  <text transform="translate(0 -280.07)" x="128.032" y="276.427" opacity=".8" style="line-height:0%" xml:space="preserve"/>
-  <text transform="translate(0 -280.07)" x="-225.327" y="274.718" opacity=".8" style="line-height:0%" xml:space="preserve"/>
-  <text transform="translate(0 -280.07)" x="120.706" y="209.983" opacity=".8" style="line-height:0%" xml:space="preserve"/>
-  <text transform="translate(0 -280.07)" x="-122.786" y="274.075" opacity=".8" style="line-height:0%" xml:space="preserve"/>
-  <text transform="translate(0 -280.07)" x="-554.856" y="450.713" opacity=".8" style="line-height:0%" xml:space="preserve"/>
-  <text transform="translate(0 -280.07)" x="-86.989" y="69.96" opacity=".8" style="line-height:0%" xml:space="preserve"/>
-  <text transform="translate(0 -280.07)" x="104.349" y="-28" opacity=".8" style="line-height:0%" xml:space="preserve"/>
-  <text transform="translate(0 -280.07)" x="110.026" y="-37.652" opacity=".8" style="line-height:0%" xml:space="preserve"/>
-  <text transform="translate(0 -280.07)" x="-243.333" y="-39.36" opacity=".8" style="line-height:0%" xml:space="preserve"/>
-  <text transform="translate(0 -280.07)" x="102.701" y="-104.095" opacity=".8" style="line-height:0%" xml:space="preserve"/>
-  <text transform="translate(0 -280.07)" x="454.795" y="44.381" opacity=".8" style="line-height:0%" xml:space="preserve"/>
-  <text transform="translate(0 -280.07)" x="460.472" y="34.729" opacity=".8" style="line-height:0%" xml:space="preserve"/>
-  <text transform="translate(0 -280.07)" x="107.112" y="33.02" opacity=".8" style="line-height:0%" xml:space="preserve"/>
-  <text transform="translate(0 -280.07)" x="453.146" y="-31.715" opacity=".8" style="line-height:0%" xml:space="preserve"/>
-  <text transform="translate(0 -280.07)" x="-115.076" y="21.627" opacity=".8" style="line-height:0%" xml:space="preserve"/>
-  <text transform="translate(0 -280.07)" x="-547.147" y="198.264" opacity=".8" style="line-height:0%" xml:space="preserve"/>
-  <text transform="translate(0 -280.07)" x="-140.884" y="220.268" opacity=".8" style="line-height:0%" xml:space="preserve"/>
-  <text transform="translate(0 -280.07)" x="58.133" y="277.345" opacity=".8" style="line-height:0%" xml:space="preserve"/>
-  <text transform="translate(0 -280.07)" x="63.81" y="267.693" opacity=".8" style="line-height:0%" xml:space="preserve"/>
-  <text transform="translate(0 -280.07)" x="-237.037" y="221.723" opacity=".8" style="line-height:0%" xml:space="preserve"/>
-  <text transform="translate(0 -280.07)" x="-45.699" y="123.763" opacity=".8" style="line-height:0%" xml:space="preserve"/>
-  <text transform="translate(0 -280.07)" x="-40.022" y="114.111" opacity=".8" style="line-height:0%" xml:space="preserve"/>
-  <text transform="translate(0 -280.07)" x="-393.381" y="112.402" opacity=".8" style="line-height:0%" xml:space="preserve"/>
-  <text transform="translate(0 -280.07)" x="-47.347" y="47.667" opacity=".8" style="line-height:0%" xml:space="preserve"/>
-  <text transform="translate(0 -280.07)" x="304.747" y="196.144" opacity=".8" style="line-height:0%" xml:space="preserve"/>
-  <text transform="translate(0 -280.07)" x="310.424" y="186.491" opacity=".8" style="line-height:0%" xml:space="preserve"/>
-  <text transform="translate(0 -280.07)" x="-42.936" y="184.783" opacity=".8" style="line-height:0%" xml:space="preserve"/>
-  <text transform="translate(0 -280.07)" x="303.098" y="120.048" opacity=".8" style="line-height:0%" xml:space="preserve"/>
-  <text transform="translate(0 -280.07)" x="-265.124" y="173.389" opacity=".8" style="line-height:0%" xml:space="preserve"/>
-  <text transform="translate(0 -280.07)" x="-697.195" y="350.027" opacity=".8" style="line-height:0%" xml:space="preserve"/>
  </g>
- <text transform="translate(-148.54 -156.57) scale(.21435)" x="-664.274" y="1159.415" font-family="'Bitstream Vera Sans'" font-size="14" opacity=".8" stroke-width="2.066" style="line-height:0%" xml:space="preserve"/>
  <g font-family="'Bitstream Vera Sans'" font-size="3.001" stroke-width=".489">
-  <text transform="translate(0 -280.07)" x="229.104" y="288.008" opacity=".8" style="line-height:0%" xml:space="preserve"/>
-  <text transform="translate(0 -280.07)" x="234.78" y="278.356" opacity=".8" style="line-height:0%" xml:space="preserve"/>
-  <text transform="translate(0 -280.07)" x="-113.626" y="271.23" opacity=".8" style="line-height:0%" xml:space="preserve"/>
-  <text transform="translate(0 -280.07)" x="-545.696" y="447.867" opacity=".8" style="line-height:0%" xml:space="preserve"/>
-  <text transform="translate(0 -280.07)" x="-86.501" y="179.939" opacity=".8" style="line-height:0%" xml:space="preserve"/>
-  <text transform="translate(0 -280.07)" x="104.837" y="81.979" opacity=".8" style="line-height:0%" xml:space="preserve"/>
-  <text transform="translate(0 -280.07)" x="110.514" y="72.326" opacity=".8" style="line-height:0%" xml:space="preserve"/>
-  <text transform="translate(0 -280.07)" x="-242.845" y="70.618" opacity=".8" style="line-height:0%" xml:space="preserve"/>
-  <text transform="translate(0 -280.07)" x="103.188" y="5.883" opacity=".8" style="line-height:0%" xml:space="preserve"/>
-  <text transform="translate(0 -280.07)" x="455.283" y="154.36" opacity=".8" style="line-height:0%" xml:space="preserve"/>
-  <text transform="translate(0 -280.07)" x="460.96" y="144.707" opacity=".8" style="line-height:0%" xml:space="preserve"/>
-  <text transform="translate(0 -280.07)" x="107.6" y="142.999" opacity=".8" style="line-height:0%" xml:space="preserve"/>
-  <text transform="translate(0 -280.07)" x="453.634" y="78.264" opacity=".8" style="line-height:0%" xml:space="preserve"/>
-  <text transform="translate(0 -280.07)" x="-114.588" y="131.605" opacity=".8" style="line-height:0%" xml:space="preserve"/>
-  <text transform="translate(0 -280.07)" x="-546.659" y="308.243" opacity=".8" style="line-height:0%" xml:space="preserve"/>
-  <text transform="translate(0 -280.07)" x="-140.396" y="330.246" opacity=".8" style="line-height:0%" xml:space="preserve"/>
-  <text transform="translate(0 -280.07)" x="122.355" y="287.794" opacity=".8" style="line-height:0%" xml:space="preserve"/>
-  <text transform="translate(0 -280.07)" x="128.032" y="278.141" opacity=".8" style="line-height:0%" xml:space="preserve"/>
-  <text transform="translate(0 -280.07)" x="-225.327" y="276.433" opacity=".8" style="line-height:0%" xml:space="preserve"/>
-  <text transform="translate(0 -280.07)" x="120.706" y="211.698" opacity=".8" style="line-height:0%" xml:space="preserve"/>
-  <text transform="translate(0 -280.07)" x="-122.786" y="275.79" opacity=".8" style="line-height:0%" xml:space="preserve"/>
-  <text transform="translate(0 -280.07)" x="-554.856" y="452.428" opacity=".8" style="line-height:0%" xml:space="preserve"/>
-  <text transform="translate(0 -280.07)" x="-86.989" y="71.675" opacity=".8" style="line-height:0%" xml:space="preserve"/>
-  <text transform="translate(0 -280.07)" x="104.349" y="-26.285" opacity=".8" style="line-height:0%" xml:space="preserve"/>
-  <text transform="translate(0 -280.07)" x="110.026" y="-35.937" opacity=".8" style="line-height:0%" xml:space="preserve"/>
-  <text transform="translate(0 -280.07)" x="-243.333" y="-37.646" opacity=".8" style="line-height:0%" xml:space="preserve"/>
-  <text transform="translate(0 -280.07)" x="102.701" y="-102.381" opacity=".8" style="line-height:0%" xml:space="preserve"/>
-  <text transform="translate(0 -280.07)" x="454.795" y="46.096" opacity=".8" style="line-height:0%" xml:space="preserve"/>
-  <text transform="translate(0 -280.07)" x="460.472" y="36.443" opacity=".8" style="line-height:0%" xml:space="preserve"/>
-  <text transform="translate(0 -280.07)" x="107.112" y="34.735" opacity=".8" style="line-height:0%" xml:space="preserve"/>
-  <text transform="translate(0 -280.07)" x="453.146" y="-30" opacity=".8" style="line-height:0%" xml:space="preserve"/>
-  <text transform="translate(0 -280.07)" x="-115.076" y="23.341" opacity=".8" style="line-height:0%" xml:space="preserve"/>
-  <text transform="translate(0 -280.07)" x="-547.147" y="199.979" opacity=".8" style="line-height:0%" xml:space="preserve"/>
-  <text transform="translate(0 -280.07)" x="-140.884" y="221.982" opacity=".8" style="line-height:0%" xml:space="preserve"/>
-  <text transform="translate(0 -280.07)" x="58.133" y="279.06" opacity=".8" style="line-height:0%" xml:space="preserve"/>
-  <text transform="translate(0 -280.07)" x="63.81" y="269.408" opacity=".8" style="line-height:0%" xml:space="preserve"/>
-  <text transform="translate(0 -280.07)" x="-237.037" y="223.438" opacity=".8" style="line-height:0%" xml:space="preserve"/>
-  <text transform="translate(0 -280.07)" x="-45.699" y="125.478" opacity=".8" style="line-height:0%" xml:space="preserve"/>
-  <text transform="translate(0 -280.07)" x="-40.022" y="115.826" opacity=".8" style="line-height:0%" xml:space="preserve"/>
-  <text transform="translate(0 -280.07)" x="-393.381" y="114.117" opacity=".8" style="line-height:0%" xml:space="preserve"/>
-  <text transform="translate(0 -280.07)" x="-47.347" y="49.382" opacity=".8" style="line-height:0%" xml:space="preserve"/>
-  <text transform="translate(0 -280.07)" x="304.747" y="197.859" opacity=".8" style="line-height:0%" xml:space="preserve"/>
-  <text transform="translate(0 -280.07)" x="310.424" y="188.206" opacity=".8" style="line-height:0%" xml:space="preserve"/>
-  <text transform="translate(0 -280.07)" x="-42.936" y="186.498" opacity=".8" style="line-height:0%" xml:space="preserve"/>
-  <text transform="translate(0 -280.07)" x="303.098" y="121.763" opacity=".8" style="line-height:0%" xml:space="preserve"/>
-  <text transform="translate(0 -280.07)" x="-265.124" y="175.104" opacity=".8" style="line-height:0%" xml:space="preserve"/>
-  <text transform="translate(0 -280.07)" x="-697.195" y="351.742" opacity=".8" style="line-height:0%" xml:space="preserve"/>
  </g>
- <text transform="translate(-148.54 -154.85) scale(.21435)" x="-664.274" y="1159.415" font-family="'Bitstream Vera Sans'" font-size="14" opacity=".8" stroke-width="2.066" style="line-height:0%" xml:space="preserve"/>
  <g font-size="3.001" stroke-width=".489">
-  <text transform="translate(0 -280.07)" x="124.545" y="198.15" font-family="'Droid Sans'" style="line-height:0%" xml:space="preserve"/>
   <g font-family="'Bitstream Vera Sans'">
-   <text transform="translate(0 -280.07)" x="234.757" y="83.943" opacity=".8" style="line-height:0%" xml:space="preserve"/>
-   <text transform="translate(0 -280.07)" x="-197.313" y="260.581" opacity=".8" style="line-height:0%" xml:space="preserve"/>
-   <text transform="translate(0 -280.07)" x="407.018" y="16.421" opacity=".8" style="line-height:0%" xml:space="preserve"/>
-   <text transform="translate(0 -280.07)" x="412.694" y="6.769" opacity=".8" style="line-height:0%" xml:space="preserve"/>
-   <text transform="translate(0 -280.07)" x="59.335" y="5.061" opacity=".8" style="line-height:0%" xml:space="preserve"/>
-   <text transform="translate(0 -280.07)" x="405.369" y="-59.674" opacity=".8" style="line-height:0%" xml:space="preserve"/>
   </g>
  </g>
  <rect transform="matrix(0 -.96296 -.96294 0 .252 -269.39)" x="-292.93" y="-12.927" width="8.792" height="8.792" rx=".44" ry=".55" filter="url(#n)" opacity=".25"/>

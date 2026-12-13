@@ -187,27 +187,15 @@
   <g
      id="g2622"
      transform="matrix(1.2382757,0,0,1.2382757,17.412713,-2.8688234)">
-    <text
-       xml:space="preserve"
-       style="font-style:normal;font-weight:normal;font-size:10.5831px;line-height:1.25;font-family:sans-serif;fill:#d4da46;fill-opacity:1;stroke:none;stroke-width:0.264578"
-       x="3.5502942"
-       y="8.9697266"
-       id="text2616"><tspan
-         sodipodi:role="line"
-         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:4.58602px;font-family:'TeX Gyre Bonum Math';-inkscape-font-specification:'TeX Gyre Bonum Math, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;fill:#d4da46;fill-opacity:1;stroke-width:0.264578"
-         x="3.5502942"
-         y="8.9697266"
-         id="tspan2614">GAP </tspan></text>
-    <text
-       xml:space="preserve"
-       style="font-style:normal;font-weight:normal;font-size:10.5831px;line-height:1.25;font-family:sans-serif;fill:#d4da46;fill-opacity:1;stroke:none;stroke-width:0.264578"
-       x="7.0333686"
-       y="12.652628"
-       id="text2620"><tspan
-         sodipodi:role="line"
-         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:4.58602px;font-family:'TeX Gyre Bonum Math';-inkscape-font-specification:'TeX Gyre Bonum Math, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;fill:#d4da46;fill-opacity:1;stroke-width:0.264578"
-         x="7.0333686"
-         y="12.652628"
-         id="tspan2618">4</tspan></text>
+    <path
+       style="font-size:4.58602px;line-height:1.25;font-family:'TeX Gyre Bonum Math';-inkscape-font-specification:'TeX Gyre Bonum Math, Normal';fill:#d4da46;stroke-width:0.264578"
+       d="m 5.4168043,7.240797 h 1.1327469 v 1.605107 q -0.2659891,0.087134 -0.5365643,0.1284086 -0.2705752,0.041274 -0.6145267,0.041274 -0.5090482,0 -0.8575857,-0.2017849 Q 4.192337,8.607431 4.0088962,8.2313773 3.8300414,7.8507377 3.8300414,7.3325174 q 0,-0.5136342 0.2017849,-0.8896879 0.2017848,-0.3760536 0.5778385,-0.5824245 0.3806396,-0.2109569 0.917204,-0.2109569 0.2751612,0 0.5182202,0.050446 0.2476451,0.050446 0.458602,0.1421666 L 6.3477664,6.1997705 Q 6.1734976,6.1218081 5.9533686,6.0667759 5.7378257,6.0117437 5.5039387,6.0117437 q -0.5870106,0 -0.917204,0.3531235 -0.3256074,0.3531235 -0.3256074,0.9676502 0,0.3898117 0.1238225,0.692489 0.1284086,0.2980913 0.3989837,0.4677741 0.2705752,0.1650967 0.7108331,0.1650967 0.215543,0 0.3668816,-0.02293 0.1513387,-0.02293 0.2751612,-0.055032 V 7.6076786 H 5.4168043 Z M 9.3883005,8.9697266 8.9939028,7.9562161 H 7.6960591 L 7.3062474,8.9697266 H 6.8889196 L 8.1684192,5.6815502 H 8.5398868 L 9.8148003,8.9697266 Z M 8.5031986,6.5987542 Q 8.4894406,6.5620661 8.4573384,6.4657596 8.4252363,6.3694532 8.3931341,6.2685608 8.365618,6.1630823 8.3472739,6.1080501 8.3151718,6.2502167 8.2738976,6.3877973 8.2326234,6.5207919 8.2051073,6.5987542 L 7.8336397,7.5893345 H 8.8700802 Z M 11.130987,5.6953083 q 0.642043,0 0.935549,0.2522311 0.293505,0.2522311 0.293505,0.7108331 0,0.2705752 -0.123823,0.5090482 -0.119236,0.233887 -0.408155,0.3806397 Q 11.543729,7.694813 11.053025,7.694813 H 10.676972 V 8.9697266 H 10.26423 V 5.6953083 Z m -0.03669,0.3531235 h -0.417327 v 1.2932577 h 0.330193 q 0.467774,0 0.697075,-0.1513387 0.229301,-0.1513387 0.229301,-0.5136342 0,-0.3164354 -0.201785,-0.4723601 -0.201785,-0.1559247 -0.637457,-0.1559247 z"
+       id="text2616"
+       aria-label="GAP " />
+    <path
+       style="font-size:4.58602px;line-height:1.25;font-family:'TeX Gyre Bonum Math';-inkscape-font-specification:'TeX Gyre Bonum Math, Normal';fill:#d4da46;stroke-width:0.264578"
+       d="M 9.5648516,11.909693 H 9.0879055 v 0.742935 H 8.6980938 V 11.909693 H 7.129675 V 11.565741 L 8.6705777,9.3598656 h 0.4173278 v 2.1875314 h 0.4769461 z m -0.8667578,-1.39415 q 0,-0.238473 0.00917,-0.40357 0.00917,-0.1696829 0.013758,-0.3210215 h -0.018344 q -0.036688,0.087134 -0.09172,0.1880268 -0.055032,0.1008927 -0.1054785,0.1696827 l -0.9814083,1.398736 h 1.1740211 z"
+       id="text2620"
+       aria-label="4" />
   </g>
 </svg>

@@ -41,7 +41,6 @@
  <rect x="4.5" y="4.5" width="55" height="55" ry="15" fill="#141414" filter="url(#filter1057)" opacity=".3" stroke-linecap="round" stroke-width="2.7444"/>
  <rect x="4.5" y="4.5" width="55" height="55" ry="15" fill="url(#linearGradient1053)" stroke-linecap="round" stroke-width="2.7444"/>
  <g transform="matrix(1.3 0 0 1.3 -573.45 -648.94)" font-size="12.666px" stroke-width=".76923">
-  <text x="730.88" y="132.19" font-family="'Droid Sans'" stroke-width=".76923"/>
  </g>
  <circle cx="-1248.7" cy="-1241.6" r="0" fill="#5e4aa6"/>
  <style type="text/css">.st0{opacity:0.15;fill:#45413C;}
@@ -169,7 +168,6 @@
   <circle cx="-56.39" cy="-73.588" r="0" fill-rule="evenodd"/>
  </g>
  <g transform="matrix(1.3 0 0 1.3 -573.45 -648.94)" font-size="12.666px" stroke-width=".76923">
-  <text x="730.88" y="132.19" font-family="'Droid Sans'" stroke-width=".76923"/>
  </g>
  <circle cx="-1248.7" cy="-1241.6" r="0" fill="#5e4aa6"/>
  <g transform="matrix(5.5677 0 0 5.5677 401.89 -1541.9)" fill="#fa7846" fill-rule="evenodd" filter="url(#filter2747-6)">
